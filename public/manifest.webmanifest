@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Furrow Live — Multiplayer Plowing",
+  "short_name": "Furrow Live",
+  "description": "Real-time Wi-Fi multiplayer tractor driving and plowing game with up to 120Hz synchronization.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "theme_color": "#24301c",
+  "background_color": "#24301c",
+  "categories": ["games"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/src/assets/images/app_icon_tractor_1797962134411.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "/src/assets/images/app_icon_tractor_1797962134411.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}

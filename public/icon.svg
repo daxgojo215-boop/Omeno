@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" fill="none">
+  <rect width="192" height="192" rx="40" fill="#24301c"/>
+  <rect x="20" y="20" width="152" height="152" rx="26" fill="#5e803a"/>
+  <path d="M20 122h152v24a26 26 0 0 1-26 26H46a26 26 0 0 1-26-26v-24Z" fill="#462e1e"/>
+  <path d="M20 134h152M20 148h152M20 162h152" stroke="#322014" stroke-width="3"/>
+  <!-- Tractor body -->
+  <rect x="64" y="64" width="66" height="44" rx="10" fill="#2f7a3e" stroke="#183f21" stroke-width="4"/>
+  <rect x="116" y="72" width="26" height="28" rx="6" fill="#266432" stroke="#183f21" stroke-width="4"/>
+  <!-- Rear wheels -->
+  <rect x="62" y="48" width="28" height="16" rx="5" fill="#1e221d"/>
+  <rect x="62" y="108" width="28" height="16" rx="5" fill="#1e221d"/>
+  <!-- Front wheels -->
+  <rect x="118" y="58" width="20" height="13" rx="4" fill="#1e221d"/>
+  <rect x="118" y="101" width="20" height="13" rx="4" fill="#1e221d"/>
+  <!-- Plow blade -->
+  <line x1="64" y1="86" x2="46" y2="86" stroke="#d5cfc2" stroke-width="5" stroke-linecap="round"/>
+  <line x1="46" y1="54" x2="46" y2="118" stroke="#9aa09a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="46" cy="64" r="3" fill="#462e1e"/>
+  <circle cx="46" cy="86" r="3" fill="#462e1e"/>
+  <circle cx="46" cy="108" r="3" fill="#462e1e"/>
+  <!-- Cab roof -->
+  <rect x="74" y="72" width="26" height="28" rx="5" fill="#d8e3cd" stroke="#183f21" stroke-width="3"/>
+</svg>

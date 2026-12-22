@@ -1,0 +1,6 @@
+{
+  "name": "Furrow Live",
+  "description": "Real-time Wi-Fi multiplayer tractor driving and plowing game with up to 120Hz server-authoritative WebSocket synchronization and mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
